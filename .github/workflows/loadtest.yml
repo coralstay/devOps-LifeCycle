@@ -1,3 +1,12 @@
+# ---
+# title: loadtest
+# description: 배포된 엔드포인트에 k6 부하 테스트를 수동 실행하는 워크플로(AWS 자격 증명 불필요)
+# authors: [coralstay]
+# license: AGPL-3.0-only
+# status: draft
+# created_date: '2026-11-06'
+# updated_date: '2026-11-06'
+# ---
 name: Load Test
 
 # Manual-only, and deliberately so: this hits a real, already-deployed HTTP

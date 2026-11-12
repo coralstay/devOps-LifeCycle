@@ -1,3 +1,12 @@
+---
+title: snippets
+description: 코드 스니펫과 검증 상태(VERIFIED·PENDING_REVIEW·OUTDATED)를 모은 레지스트리
+authors: [coralstay]
+license: AGPL-3.0-only
+status: draft
+created_date: '2026-11-06'
+updated_date: '2026-11-06'
+---
 # 🧩 devOps-LifeCycle 코드 스니펫 레지스트리
 
 - 전체: 1개 (`VERIFIED` 0 · `PENDING_REVIEW` 1 · `OUTDATED` 0)

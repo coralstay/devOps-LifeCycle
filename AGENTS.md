@@ -1,3 +1,12 @@
+---
+title: AGENTS
+description: 에이전트가 Backlog.md 지침을 먼저 읽고 CLI로만 태스크를 다루도록 하는 작업 지침
+authors: [coralstay]
+license: AGPL-3.0-only
+status: draft
+created_date: '2026-11-06'
+updated_date: '2026-11-06'
+---
 
 <!-- BACKLOG.MD GUIDELINES START -->
 <!-- backlog.md-instructions-version: 1.55.3 -->

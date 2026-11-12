@@ -1,3 +1,12 @@
+# ---
+# title: terraform-ci
+# description: Terraform 변경 PR마다 린트·보안 스캔·테스트·비용 diff·plan 코멘트를 돌리는 CI 워크플로
+# authors: [coralstay]
+# license: AGPL-3.0-only
+# status: draft
+# created_date: '2026-11-06'
+# updated_date: '2026-11-06'
+# ---
 name: terraform-ci
 
 # Runs quality gates on every PR that touches Terraform code: gitleaks, fmt,

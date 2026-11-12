@@ -1,3 +1,12 @@
+---
+title: SLO
+description: example-dev 스택의 가용성·지연 SLO와 에러 버짓 정책을 담은 템플릿
+authors: [coralstay]
+license: AGPL-3.0-only
+status: draft
+created_date: '2026-11-06'
+updated_date: '2026-11-06'
+---
 # SLO — example-dev
 
 Template. Copy this file into each new `live/<project>` and fill in real numbers with the team before going to production.

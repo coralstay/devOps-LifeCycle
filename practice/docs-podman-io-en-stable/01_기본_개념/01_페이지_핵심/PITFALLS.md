@@ -1,3 +1,12 @@
+---
+title: PITFALLS
+description: podman 문서 01_페이지_핵심 실습의 실패 조건·흔한 실수·점검 체크리스트
+authors: [coralstay]
+license: AGPL-3.0-only
+status: draft
+created_date: '2026-11-06'
+updated_date: '2026-11-06'
+---
 # ⚠️ docs-podman-io-en-stable — 01_기본_개념 / 01_페이지_핵심 Pitfalls (1p)
 
 ## 1. 언제 제대로 동작하지 않는가 (Failure Modes & Edge Cases)

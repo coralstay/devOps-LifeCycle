@@ -1,3 +1,12 @@
+// ---
+// title: basic-load
+// description: 20 VU 정상 부하 뒤 500 VU 급증을 거는 k6 부하 테스트 템플릿(SLO 임계값 연동)
+// authors: [coralstay]
+// license: AGPL-3.0-only
+// status: draft
+// created_date: '2026-11-06'
+// updated_date: '2026-11-06'
+// ---
 // k6 load test template. Thresholds should mirror the target stack's SLO.md
 // so a failing threshold means "this deploy would violate the SLO."
 //
