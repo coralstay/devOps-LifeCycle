@@ -1,3 +1,12 @@
+# ---
+# title: infracost
+# description: live/example-dev 스택의 비용을 추정하는 Infracost 다중 프로젝트 설정
+# authors: [coralstay]
+# license: AGPL-3.0-only
+# status: draft
+# created_date: '2026-11-06'
+# updated_date: '2026-11-06'
+# ---
 # Infracost multi-project config.
 # Usage: infracost breakdown --config-file infracost.yml
 #        infracost diff --config-file infracost.yml --compare-to infracost-base.json

@@ -1,5 +1,13 @@
 #!/usr/bin/env bash
-# 프로젝트 실습 실행·테스트·역추적·스니펫 도구 치트시트
+# ---
+# title: help
+# description: 실습 실행·테스트·역추적·스니펫 도구의 사용법 치트시트를 출력하는 스크립트
+# authors: [coralstay]
+# license: AGPL-3.0-only
+# status: draft
+# created_date: '2026-11-06'
+# updated_date: '2026-11-06'
+# ---
 set -euo pipefail
 cat << 'EOF'
 ======================================================================

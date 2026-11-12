@@ -1,3 +1,12 @@
+# ---
+# title: .checkov
+# description: Terraform 모듈·bootstrap·live를 soft-fail로 점검하는 Checkov IaC 보안 스캔 설정
+# authors: [coralstay]
+# license: AGPL-3.0-only
+# status: draft
+# created_date: '2026-11-06'
+# updated_date: '2026-11-06'
+# ---
 # Checkov runs alongside Trivy rather than instead of it — the two catch
 # different things and a mature IaC stack typically runs both (see the
 # root README's tooling notes).

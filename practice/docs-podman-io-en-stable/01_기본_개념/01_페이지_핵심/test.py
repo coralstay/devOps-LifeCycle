@@ -1,3 +1,12 @@
+# ---
+# title: test
+# description: 01_페이지_핵심 실습에 main.py가 있는지만 확인하는 단위 테스트
+# authors: [coralstay]
+# license: AGPL-3.0-only
+# status: draft
+# created_date: '2026-11-06'
+# updated_date: '2026-11-06'
+# ---
 # Unit test: content=docs-podman-io-en-stable | chapter=01_기본_개념 | section=01_페이지_핵심 | pages=1p
 import pathlib
 

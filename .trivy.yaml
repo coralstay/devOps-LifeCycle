@@ -1,3 +1,12 @@
+# ---
+# title: .trivy
+# description: scenarios를 건너뛰고 misconfig·secret을 CRITICAL~MEDIUM으로 검사하는 Trivy 스캔 설정
+# authors: [coralstay]
+# license: AGPL-3.0-only
+# status: draft
+# created_date: '2026-11-06'
+# updated_date: '2026-11-06'
+# ---
 # Trivy config/IaC scan settings.
 # Run with: trivy config --config .trivy.yaml .
 scan:
